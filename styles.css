@@ -40,6 +40,199 @@ input {
   padding: 22px;
 }
 
+.masthead {
+  position: relative;
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr) 210px;
+  align-items: center;
+  gap: 22px;
+  min-height: 210px;
+  margin-bottom: 12px;
+  padding: 22px;
+  border: 1px solid var(--line);
+  background:
+    linear-gradient(90deg, rgba(157, 17, 27, 0.24), transparent 28%, rgba(200, 162, 74, 0.1)),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.025) 0 1px, transparent 1px 42px),
+    #070405;
+  overflow: hidden;
+}
+
+.masthead::after {
+  content: "";
+  position: absolute;
+  inset: auto 22px 18px 22px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  opacity: 0.55;
+}
+
+.mastCopy {
+  text-align: center;
+  z-index: 1;
+}
+
+.mastCopy h1 {
+  margin: 0;
+  color: #d9bd78;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(46px, 7vw, 86px);
+  line-height: 0.95;
+  text-transform: uppercase;
+  text-shadow: 0 3px 0 #2d170d, 0 0 28px rgba(157, 17, 27, 0.5);
+}
+
+.subtitle {
+  margin: 14px 0 8px;
+  color: #f5e7c8;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(16px, 2vw, 24px);
+  text-transform: uppercase;
+}
+
+.loreline {
+  margin: 0;
+  color: #b7352b;
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.armorMark,
+.wingDrop {
+  position: relative;
+  min-height: 160px;
+  z-index: 1;
+}
+
+.armorMark::before {
+  content: "";
+  position: absolute;
+  left: 12px;
+  top: 10px;
+  width: 126px;
+  height: 142px;
+  border: 2px solid rgba(200, 162, 74, 0.46);
+  border-radius: 48% 48% 18% 18%;
+  background:
+    radial-gradient(circle at 50% 28%, #54e6ff 0 4px, transparent 5px),
+    linear-gradient(120deg, #230307, #9d111b 46%, #2b0508 47% 100%);
+  box-shadow: inset 0 0 28px rgba(0,0,0,0.8), 0 0 34px rgba(157, 17, 27, 0.26);
+}
+
+.armorMark::after {
+  content: "";
+  position: absolute;
+  left: 58px;
+  top: 92px;
+  width: 44px;
+  height: 58px;
+  clip-path: polygon(50% 0, 100% 46%, 72% 100%, 28% 100%, 0 46%);
+  background: var(--gold);
+}
+
+.wingDrop::before {
+  content: "";
+  position: absolute;
+  right: 36px;
+  top: 24px;
+  width: 78px;
+  height: 118px;
+  border: 2px solid #d7b45f;
+  border-radius: 50% 50% 48% 48%;
+  clip-path: polygon(50% 0, 86% 52%, 70% 100%, 30% 100%, 14% 52%);
+  background: radial-gradient(circle at 45% 30%, #ff8570, #9d111b 44%, #280308 100%);
+  box-shadow: 0 0 35px rgba(157, 17, 27, 0.45);
+}
+
+.wingDrop::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 18px;
+  width: 178px;
+  height: 104px;
+  background:
+    linear-gradient(150deg, transparent 0 32%, rgba(200, 162, 74, 0.8) 33% 36%, transparent 37%),
+    linear-gradient(30deg, transparent 0 32%, rgba(200, 162, 74, 0.8) 33% 36%, transparent 37%);
+  opacity: 0.85;
+}
+
+.featureStrip {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.featureStrip span {
+  display: grid;
+  place-items: center;
+  min-height: 66px;
+  padding: 8px;
+  border: 1px solid rgba(200, 162, 74, 0.34);
+  background: rgba(10, 7, 8, 0.9);
+  color: #f0dfba;
+  font-size: 12px;
+  font-weight: 800;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.customBoard {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 16px;
+  margin-bottom: 12px;
+  padding: 14px;
+  border: 1px solid rgba(200, 162, 74, 0.34);
+  background: rgba(7, 4, 5, 0.94);
+}
+
+.customBoardCopy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.customBoardCopy h2 {
+  margin-bottom: 10px;
+  color: #d9bd78;
+  font-family: Georgia, "Times New Roman", serif;
+  text-transform: uppercase;
+}
+
+.customBoardCopy p:not(.eyebrow) {
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.customBoardCopy a {
+  display: inline-grid;
+  place-items: center;
+  min-height: 44px;
+  margin-top: 8px;
+  padding: 0 14px;
+  border: 1px solid rgba(200, 162, 74, 0.72);
+  border-radius: 6px;
+  background: var(--gold);
+  color: #120a0c;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.customBoardImage {
+  display: block;
+  min-width: 0;
+  border: 1px solid var(--line);
+  background: #000;
+}
+
+.customBoardImage img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .workspace {
   display: grid;
   grid-template-columns: 330px minmax(0, 1fr);
@@ -87,6 +280,13 @@ h2 {
   font-size: 24px;
   line-height: 1.15;
   letter-spacing: 0;
+}
+
+.railTitle {
+  margin-bottom: 12px;
+  color: #d9bd78;
+  font-family: Georgia, "Times New Roman", serif;
+  text-transform: uppercase;
 }
 
 h3 {
@@ -199,6 +399,12 @@ select {
   border-bottom: 1px solid var(--line);
 }
 
+.panelHeader h2 {
+  color: #d9bd78;
+  font-family: Georgia, "Times New Roman", serif;
+  text-transform: uppercase;
+}
+
 .count {
   margin: 0;
   color: var(--muted);
@@ -266,7 +472,63 @@ select {
   display: none;
 }
 
+.installBar {
+  display: grid;
+  grid-template-columns: 160px repeat(5, 1fr);
+  gap: 10px;
+  margin-top: 12px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  background: #080506;
+  color: #e7d2a5;
+}
+
+.installBar strong {
+  color: var(--gold);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  text-transform: uppercase;
+}
+
+.installBar span {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 42px;
+  font-size: 13px;
+}
+
+.installBar b {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: #160b08;
+}
+
 @media (max-width: 980px) {
+  .masthead {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .armorMark,
+  .wingDrop {
+    display: none;
+  }
+
+  .featureStrip,
+  .customBoard,
+  .installBar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .customBoard {
+    grid-template-columns: 1fr;
+  }
+
   .workspace,
   .previewPane {
     grid-template-columns: 1fr;
@@ -296,5 +558,10 @@ select {
   .panelHeader {
     align-items: start;
     flex-direction: column;
+  }
+
+  .featureStrip,
+  .installBar {
+    grid-template-columns: 1fr;
   }
 }
