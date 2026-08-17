@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Crimson Reliquary Theme Forge</title>
+    <meta name="description" content="Original gothic sci-fi mobile theme generator for wallpapers, icons, folders, and widget panels.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="workspace" aria-label="Theme forge">
+        <aside class="rail">
+          <div>
+            <p class="eyebrow">Theme Forge</p>
+            <h1>Crimson Reliquary</h1>
+            <p class="lede">Original red, black, and antique-gold gothic sci-fi assets for Android launchers.</p>
+          </div>
+
+          <div class="controls" aria-label="Theme controls">
+            <label>
+              Variant
+              <select id="variantSelect">
+                <option value="standard">Standard Red</option>
+                <option value="amoled">AMOLED Black</option>
+                <option value="gold">Gold Reliquary</option>
+              </select>
+            </label>
+
+            <label>
+              Motif intensity
+              <input id="intensityRange" type="range" min="1" max="5" value="4">
+            </label>
+
+            <div class="segmented" role="tablist" aria-label="Asset type">
+              <button class="active" data-panel="wallpapers" type="button">Wallpapers</button>
+              <button data-panel="icons" type="button">Icons</button>
+              <button data-panel="folders" type="button">Folders</button>
+              <button data-panel="widgets" type="button">Widgets</button>
+              <button data-panel="guide" type="button">Setup</button>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button id="downloadSelected" class="primary" type="button">Download selected PNG</button>
+            <button id="downloadVisible" type="button">Download visible set</button>
+          </div>
+        </aside>
+
+        <section class="previewPane">
+          <div class="phone" aria-label="Phone preview">
+            <canvas id="phoneCanvas" width="432" height="936"></canvas>
+          </div>
+
+          <div class="panel">
+            <div class="panelHeader">
+              <div>
+                <p id="panelKicker" class="eyebrow">Wallpapers</p>
+                <h2 id="panelTitle">Home and lockscreen gallery</h2>
+              </div>
+              <p id="assetCount" class="count">5 assets</p>
+            </div>
+
+            <div id="assetGrid" class="assetGrid" aria-live="polite"></div>
+
+            <div id="setupGuide" class="setupGuide hidden">
+              <h3>Apply on Android</h3>
+              <ol>
+                <li>Download wallpapers and icons from this page.</li>
+                <li>Move the PNG files to your phone.</li>
+                <li>Set wallpapers from your gallery or launcher wallpaper picker.</li>
+                <li>For icons, use Nova Launcher, Lawnchair, Smart Launcher, or another launcher with manual icon editing.</li>
+                <li>Long-press an app icon, choose edit, then select a matching Crimson Reliquary PNG.</li>
+                <li>Use widget panels as KWGT, launcher widget, or home-screen background art.</li>
+              </ol>
+              <p class="note">The visual language is original fan-inspired gothic sci-fi: no official faction badges, logos, or copied artwork.</p>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
